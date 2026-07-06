@@ -2,7 +2,7 @@ import React from 'react';
 import MainBanner from '../comnponents/MainBanner';
 import Categories from '../comnponents/Categories';
 import BestSeller from '../comnponents/BestSeller';
-import BottomBanner from '../comnponents/BOttomBanner';
+import BottomBanner from '../comnponents/BottomBanner';
 import NewsLetter from '../comnponents/NewsLetter';
 
 const Home = () => {
